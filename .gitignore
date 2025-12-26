@@ -1,0 +1,9 @@
+data
+venv
+mlruns
+de421.bsp
+mlflow.db
+.env
+*.sqlite
+catboost_info
+.eptr2-tgt
